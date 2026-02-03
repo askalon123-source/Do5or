@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Вход</title>
+    <link rel="stylesheet" href="../css/login.css">
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<div class="screen">
+
+    <img src="../assets/image3.jpg" class="top-image" alt="">
+
+    <div class="title">Вход в аккаунт</div>
+
+    <div class="input-row">
+        <img src="../assets/email_icon.png" class="icon" alt="">
+        <input type="email" id="email_et" placeholder="Email">
+    </div>
+
+    <div class="input-row">
+        <img src="../assets/password_icon.png" class="icon" alt="">
+        <input type="password" id="password_et" placeholder="Пароль">
+    </div>
+
+    <div class="register-row">
+        <span>Впервые здесь?</span>
+        <span id="go_to_register_activity_tv" class="register-link">Создай новый аккаунт</span>
+    </div>
+
+    <button id="login_btn">Войти</button>
+
+    <div id="progressBar" class="progress hidden"></div>
+
+</div>
+
+<script src="../js/firebase-init.js"></script>
+<script src="../js/router.js"></script>
+<script src="../js/login.js"></script>
+</body>
+</html>

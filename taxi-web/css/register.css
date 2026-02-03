@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    background-color: #2196F3; /* blue */
+    font-family: 'Ubuntu', Arial, sans-serif;
+}
+
+.screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+.back-btn {
+    width: 40px;
+    height: 43px;
+    align-self: flex-start;
+    margin-top: 20px;
+    margin-left: 2px;
+}
+
+.top-image {
+    width: 178px;
+    height: 139px;
+    margin-top: 16px;
+    object-fit: contain;
+}
+
+.title {
+    margin-top: 16px;
+    font-size: 30px;
+    color: #000;
+    text-align: center;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    margin-top: 16px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.icon {
+    width: 24px;
+    height: 24px;
+}
+
+input {
+    flex: 1;
+    margin-left: 9px;
+    padding: 10px 6px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+}
+
+.consent {
+    margin-top: 15px;
+    width: 100%;
+    max-width: 340px;
+    color: white;
+    font-size: 14px;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.policy-link {
+    text-align: center;
+    margin-top: 8px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.role-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+    width: 100%;
+    max-width: 340px;
+}
+
+.role-btn {
+    flex: 1;
+    padding: 10px;
+    background: #FFC107;
+    border: none;
+    color: #000;
+    font-size: 15px;
+}
+
+.role-btn.selected {
+    background: #4CAF50;
+    color: #fff;
+}
+
+.signup-btn {
+    width: 268px;
+    max-width: 100%;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    padding: 12px;
+    background: #FFC107;
+    border: none;
+    font-size: 16px;
+    color: #000;
+}
+
+.progress {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ccc;
+    border-top: 5px solid #333;
+    border-radius: 50%;
+    margin-top: 20px;
+    animation: spin 1s linear infinite;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}

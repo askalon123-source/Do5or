@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Регистрация</title>
+    <link rel="stylesheet" href="../css/register.css">
+
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+</head>
+<body>
+
+<div class="screen">
+
+    <img src="../assets/exitbtn.png" id="back_btn" class="back-btn" alt="Назад">
+
+    <img src="../assets/image3.jpg" class="top-image" alt="">
+
+    <div class="title">Регистрация</div>
+
+    <div class="input-row">
+        <img src="../assets/email_icon.png" class="icon" alt="">
+        <input type="email" id="email_et" placeholder="Email">
+    </div>
+
+    <div class="input-row">
+        <img src="../assets/username_icon.png" class="icon" alt="">
+        <input type="text" id="username_et" placeholder="Имя пользователя">
+    </div>
+
+    <div class="input-row">
+        <img src="../assets/password_icon.png" class="icon" alt="">
+        <input type="password" id="password_et" placeholder="Пароль">
+    </div>
+
+    <div class="consent">
+        <label class="checkbox-row">
+            <input type="checkbox" id="consent_checkbox">
+            <span>Я принимаю условия обработки персональных данных</span>
+        </label>
+
+        <div id="privacy_policy_tv" class="policy-link">
+            Ознакомиться с договором
+        </div>
+    </div>
+
+    <div class="role-row">
+        <button id="driver_btn" class="role-btn">Водитель</button>
+        <button id="client_btn" class="role-btn">Клиент</button>
+    </div>
+
+    <button id="sign_up_btn" class="signup-btn">Зарегистрироваться</button>
+
+    <div id="progressBar" class="progress hidden"></div>
+
+</div>
+
+<script src="../js/firebase-init.js"></script>
+<script src="../js/router.js"></script>
+<script src="../js/register.js"></script>
+</body>
+</html>
